@@ -1,0 +1,13 @@
+[package]
+name = "durparse"
+version = "0.1.0"
+edition = "2021"
+authors = ["Marcus Lee"]
+description = "Parse human durations like 1h30m into whole seconds"
+license = "MIT"
+
+[lib]
+name = "durparse"
+path = "src/lib.rs"
+
+[dependencies]
